@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: zen-fermi-571459ba33-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: zen-fermi-571459ba33
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
